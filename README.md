@@ -1,40 +1,40 @@
 # Hi, I'm Sal 👋
 
-**Software Engineer** | Backend Architecture Enthusiast | Python Specialist
+I'm a senior software engineer in Toronto. I build backend systems, data pipelines and the product features on top of them, mostly in Python and TypeScript.
 
-I build scalable backend systems and architect solutions that drive real business impact. Currently helping a company deliver robust software infrastructure that powers their platform.
+At **Flywheel Digital** (formerly Perpetua Labs), I'm the tech lead for a machine learning product that recommends advertising budgets. I've owned it from the first idea through to customer adoption. My work there also includes:
 
-## 🔧 What I Do
+- REST and GraphQL APIs in Django and Node.js
+- Serverless model computation on AWS Lambda
+- Data pipelines with Airflow and BigQuery
+- User-facing features built on LLM APIs
 
-I specialize in backend development with a focus on system design and architecture. My approach centers on building maintainable, performant systems that solve complex problems elegantly.
+Most of that code is private, so here's something you can look at.
 
-**Core Expertise:**
-- **Languages:** Python (primary), with adaptability across the stack
-- **Focus Areas:** Backend development, system architecture, API design
-- **Philosophy:** Continuously learning and adopting the right tools for the problem at hand
+## Featured project
 
-## 💡 What Drives Me
+### [Job Tracker](https://github.com/floatingkernal/job-tracker)
 
-I'm energized by the architectural challenges that come with scaling systems and the strategic decisions that make software truly valuable to a business. I believe the best engineers are the ones who understand not just *how* to build, but *what* to build and *why* it matters.
+A local-first job search dashboard where an AI agent does the data entry and a person makes the decisions. Claude turns recruiter emails into structured leads, which wait in an inbox until I approve them.
 
-While my GitHub may not be filled with side projects (senior IC life keeps me busy!), my real contributions happen in production environments where uptime, performance, and business impact are measured in real metrics.
+- Scanning the same email twice doesn't create a duplicate
+- New information never overwrites my own notes or pipeline stage
+- Each import either finishes completely or changes nothing
 
-## 🎯 What I'm Looking For
+Built with React, Express and SQLite.
 
-I'm interested in senior backend roles where I can:
-- Architect systems that define how companies scale
-- Make technical decisions that influence product direction
-- Mentor teams and elevate engineering culture
-- Solve problems that genuinely move the needle
+## Also running
 
-## 📫 Let's Connect
+**A self-hosted home lab** with a Tailscale network, shared storage, automated backups and a few 3D-printed parts. It's where I get to be my own on-call engineer.
 
-If you're building something interesting and need someone who can navigate the full spectrum from architectural decisions to implementation details, I'd love to chat.
+## Tools I use most
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/salman-sharif-swe/)
-- 📧 salmansharif99@gmail.com
-- 🌐 [Website](https://salmansharif.me/)
+**Backend:** Python, Django, Node.js, TypeScript, PostgreSQL<br>
+**Data and cloud:** BigQuery, Airflow, AWS Lambda, GCP, Docker<br>
+**Frontend:** React
 
----
+## Get in touch
 
-*"The best code is code that doesn't need to be written, but when it does, it should be built to last."*
+I'm interested in senior backend and full-stack roles, remote or in Toronto.
+
+[LinkedIn](https://www.linkedin.com/in/salman-sharif-swe/) · [Website](https://salmansharif.me/) · [Email](mailto:salmansharif99@gmail.com)
