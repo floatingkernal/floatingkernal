@@ -1,15 +1,17 @@
 # Hi, I'm Sal 👋
 
-I'm a senior software engineer in Toronto. I build backend systems, data pipelines and the product features on top of them, mostly in Python and TypeScript.
+I'm a senior software developer in Toronto. I design and build backend systems and APIs, mostly in Python and TypeScript, and I like owning a product from the first idea until people are using it.
 
-At **Flywheel Digital** (formerly Perpetua Labs), I'm the tech lead for a machine learning product that recommends advertising budgets. I've owned it from the first idea through to customer adoption. My work there also includes:
+Most of my work is in private repos, so here's a short version, followed by a project you can look at.
+
+## What I've worked on
+
+**Previously at Flywheel Digital** (formerly Perpetua Labs), I was the tech lead for a machine learning product that recommended advertising budgets, from the first idea through to customer adoption. I also worked on:
 
 - REST and GraphQL APIs in Django and Node.js
 - Serverless model computation on AWS Lambda
 - Data pipelines with Airflow and BigQuery
 - User-facing features built on LLM APIs
-
-Most of that code is private, so here's something you can look at.
 
 ## Featured project
 
@@ -35,6 +37,6 @@ Built with React, Express and SQLite.
 
 ## Get in touch
 
-I'm interested in senior backend and full-stack roles, remote or in Toronto.
+Always happy to talk about interesting backend and AI work.
 
 [LinkedIn](https://www.linkedin.com/in/salman-sharif-swe/) · [Website](https://salmansharif.me/) · [Email](mailto:salmansharif99@gmail.com)
